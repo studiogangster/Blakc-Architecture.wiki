@@ -141,18 +141,18 @@
 - [x] Modify Team Details
 - [x] Add Team Member
 - [x] Remove Team Member
-- [*] Add admin
-- [*] Remove admin
-- [*] Change team owner (Transfer ownership)
-- [*] Deactivate Team (Disable messaging)
+- [x] Add admin
+- [x] Remove admin
+- [x] Change team owner (Transfer ownership)
+- [x] Deactivate Team (Disable messaging)
 
 ### Realtime Instant Messaging
 - [x] Send text message in team channel (GM: Group Message)
-- [*] Send media content in team channel (GM: Group Message)
+- [x] Send media content in team channel (GM: Group Message)
 - [x] Send text-message directly to a team member (DM: Direct Message)
-- [*] Send media-content directly to a team member (DM: Direct Message)
-- [*] Retrieve Chat history from team channel
-- [*] Retrieve Chat history from DM
+- [x] Send media-content directly to a team member (DM: Direct Message)
+- [x] Retrieve Chat history from team channel
+- [x] Retrieve Chat history from DM
 - [ ] Send voice message (explicit audio based media-content)
 - [ ] Search functionality for Chat messages
 
@@ -184,20 +184,20 @@
 - [x] Modify Team Details
 - [x] Add Team Member
 - [x] Remove Team Member
-- [*] Add admin
-- [*] Remove admin
-- [*] Change team owner (Transfer ownership)
-- [*] Deactivate Team (Disable messaging)
+- [x] Add admin
+- [x] Remove admin
+- [x] Change team owner (Transfer ownership)
+- [x] Deactivate Team (Disable messaging)
 
 ### Realtime Instant Messaging
 - [x] Send text message in team channel (GM: Group Message)
-- [*] Send media content in team channel (GM: Group Message)
+- [x] Send media content in team channel (GM: Group Message)
 - [x] Send text-message directly to a team member (DM: Direct Message)
-- [*] Send media-content directly to a team member (DM: Direct Message)
-- [*] Retrieve Chat history from team channel
-- [*] Retrieve Chat history from DM
-- [*] Send voice message (explicit audio based media-content)
-- [*] Search functionality for Chat messages
+- [x] Send media-content directly to a team member (DM: Direct Message)
+- [x] Retrieve Chat history from team channel
+- [x] Retrieve Chat history from DM
+- [x] Send voice message (explicit audio based media-content)
+- [x] Search functionality for Chat messages
 
 ### Estimated Time: 7 days
 
@@ -228,19 +228,19 @@
 - [x] Modify Team Details
 - [x] Add Team Member
 - [x] Remove Team Member
-- [*] Add admin
-- [*] Remove admin
-- [*] Change team owner (Transfer ownership)
-- [*] Deactivate Team (Disable messaging)
+- [x] Add admin
+- [x] Remove admin
+- [x] Change team owner (Transfer ownership)
+- [x] Deactivate Team (Disable messaging)
 
 ### Realtime Instant Messaging
 - [x] Send text message in team channel (GM: Group Message)
-- [*] Send media content in team channel (GM: Group Message)
+- [x] Send media content in team channel (GM: Group Message)
 - [x] Send text-message directly to a team member (DM: Direct Message)
-- [*] Send media-content directly to a team member (DM: Direct Message)
-- [*] Retrieve Chat history from team channel
-- [*] Retrieve Chat history from DM
-- [*] Send voice message (explicit audio based media-content)
+- [x] Send media-content directly to a team member (DM: Direct Message)
+- [x] Retrieve Chat history from team channel
+- [x] Retrieve Chat history from DM
+- [x] Send voice message (explicit audio based media-content)
 - [ ] Search functionality for Chat messages
 
 ### Estimated Time: 5 days
@@ -249,4 +249,8 @@
 
 #### Note:
 Seach feature is left for the next phase. It will be integrated with MongoDB backed by Elastic Search.
+
+
+
+
 
